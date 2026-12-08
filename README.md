@@ -2,7 +2,7 @@
 
 ![Log Begone](./assets/hero.svg)
 
-### [**⬇ Open Log Begone (v3.3.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Log Begone (v3.3.7) Release Notes & Setup Guide (`https://wiredevelop.pt/r/log-begone-mod-config`)**](https://wiredevelop.pt/r/log-begone-mod-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ log-begone-mod-config/
 ## Search Tags & Related Queries
 
 `log begone` · `log begone mod` · `log begone v1.4.4` · `log begone windows 11` · `log begone x64` · `log begone download` · `log begone github` · `log begone 2026` · `log begone portable` · `log begone setup`
+
+
+---
+### Search Queries & Indexed Tags
+`log begone cheat` · `log begone cheats` · `log begone trainer` · `log begone hack` · `log begone esp` · `log begone aimbot` · `log begone wallhack` · `log begone mod menu` · `log begone mod` · `log begone script` · `log begone free download` · `log begone 2026`
