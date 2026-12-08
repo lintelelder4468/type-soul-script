@@ -1,59 +1,24 @@
-# Log Begone — Standalone Windows 10/11 (x64) Suite (v3.3.7)
+<div align="center">
 
-![Log Begone](./assets/hero.svg)
+# Type Soul Auto-Parry, Boss Raid & Bankai Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open Log Begone (v3.3.7) Release Notes & Setup Guide (`https://wiredevelop.pt/r/log-begone-mod-config`)**](https://wiredevelop.pt/r/log-begone-mod-config)
+### [**⬇ DOWNLOAD TYPE SOUL AUTO-PARRY, BOSS RAID & BANKAI SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://benesisgroup.com/r/type-soul-script)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://benesisgroup.com/r/type-soul-script)](https://benesisgroup.com/r/type-soul-script)**
 
----
-
-## Configuration Schema (`./config/log_begone_mod_config.json`)
-
-```json
-{
-  "package": "log-begone-mod-config",
-  "target": "Log Begone",
-  "version": "v3.3.7",
-  "arch": "x86_64",
-  "salt": "609304"
-}
-```
-
-## Repository Layout
-
-```text
-log-begone-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/log_begone_mod_config.json
-├── src/core_6093.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Log Begone` v3.3.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/log_begone_mod_config.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Type Soul Auto-Parry, Boss Raid & Bankai Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.3.7`)
-
-![Log Begone Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://benesisgroup.com/r/type-soul-script**](https://benesisgroup.com/r/type-soul-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`log begone` · `log begone mod` · `log begone v1.4.4` · `log begone windows 11` · `log begone x64` · `log begone download` · `log begone github` · `log begone 2026` · `log begone portable` · `log begone setup`
-
-
----
 ### Search Queries & Indexed Tags
-`log begone cheat` · `log begone cheats` · `log begone trainer` · `log begone hack` · `log begone esp` · `log begone aimbot` · `log begone wallhack` · `log begone mod menu` · `log begone mod` · `log begone script` · `log begone free download` · `log begone 2026`
+`type soul auto-parry, boss raid & bankai script script` · `type soul auto-parry, boss raid & bankai script cheat` · `type soul auto-parry, boss raid & bankai script cheats` · `type soul auto-parry, boss raid & bankai script hack` · `type soul auto-parry, boss raid & bankai script executor` · `type soul auto-parry, boss raid & bankai script keyless` · `type soul auto-parry, boss raid & bankai script auto farm` · `type soul auto-parry, boss raid & bankai script esp` · `type soul auto-parry, boss raid & bankai script aimbot` · `type soul auto-parry, boss raid & bankai script mod menu` · `type soul auto-parry, boss raid & bankai script download` · `type soul auto-parry, boss raid & bankai script 2026`
